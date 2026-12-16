@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>For Mama ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="stars"></div>
+
+  <header class="topbar">
+    <a href="#" class="logo">MAMA <span>✦</span></a>
+    <span class="top-note">A LITTLE WORLD FOR YOU</span>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <p class="eyebrow">✦ A SPECIAL PLACE ✦</p>
+      <h1>For My <span>Mama</span></h1>
+      <p class="hero-sub">Some people make ordinary days unforgettable.</p>
+      <button class="gold-btn" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">
+        Explore Your Little World ↓
+      </button>
+      <div class="scroll-note">SCROLL TO EXPLORE</div>
+    </section>
+
+    <section id="letter" class="section">
+      <p class="eyebrow">01 — A LETTER FOR YOU</p>
+      <h2>A Few Words, <span>From My Heart</span></h2>
+      <div class="letter-card">
+        <div class="gold-star">✦</div>
+        <p>Dear Mama,</p>
+        <p>
+          Some friendships are difficult to explain. They become a part
+          of our everyday lives, our memories, and the little moments
+          that matter most.
+        </p>
+        <p>
+          Thank you for being someone I can trust, laugh with, and count
+          on. No matter how life changes, I hope you always remember
+          that you have someone cheering for you.
+        </p>
+        <p>Keep being you. You are one of a kind.</p>
+        <p class="signature">With lots of love, ✨</p>
+      </div>
+    </section>
+
+    <section class="section age-section">
+      <p class="eyebrow">02 — YOUR JOURNEY</p>
+      <h2>Every Second Counts</h2>
+      <p class="muted">Since 21 December 2008</p>
+      <div class="age-grid">
+        <div class="age-box"><strong id="years">00</strong><span>YEARS</span></div>
+        <div class="age-box"><strong id="months">00</strong><span>MONTHS</span></div>
+        <div class="age-box"><strong id="days">00</strong><span>DAYS</span></div>
+        <div class="age-box"><strong id="hours">00</strong><span>HOURS</span></div>
+        <div class="age-box"><strong id="minutes">00</strong><span>MINUTES</span></div>
+        <div class="age-box"><strong id="seconds">00</strong><span>SECONDS</span></div>
+      </div>
+      <p class="muted small">A new second, a new memory.</p>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">03 — LITTLE MEMORIES</p>
+      <h2>Moments Worth <span>Keeping</span></h2>
+      <p class="muted">A collection of our favourite memories.</p>
+      <div class="memory-grid" id="memoryGrid"></div>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">04 — OPEN WHEN</p>
+      <h2>For Every Kind of <span>Day</span></h2>
+      <div class="open-grid">
+        <article class="open-card">
+          <h3>Open when you feel low</h3>
+          <p>You matter more than you realise. Take things one step at a time. Better days can still be ahead. 💛</p>
+        </article>
+        <article class="open-card">
+          <h3>Open when you need a laugh</h3>
+          <p>Remember all the silly things we've done? Some memories deserve unlimited replays. 😂</p>
+        </article>
+        <article class="open-card">
+          <h3>Open when you feel alone</h3>
+          <p>You have people who care about you. Never underestimate how much you mean to others.</p>
+        </article>
+        <article class="open-card">
+          <h3>Open when you achieve something</h3>
+          <p>Celebrate every little win. You worked for it, and you deserve to enjoy it! ✨</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">05 — OUR LITTLE STORY</p>
+      <h2>Some Things Never <span>Get Old</span></h2>
+      <div class="story-card">
+        <div class="story-symbol">♫</div>
+        <h3>Our Memory Playlist</h3>
+        <p class="muted">Add your favourite song to this special place.</p>
+        <audio controls preload="none">
+          <source src="Assets/our-song.mp3" type="audio/mpeg">
+          Your browser does not support audio.
+        </audio>
+        <p class="small muted">Place your song at Assets/our-song.mp3</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">06 — A LITTLE QUIZ</p>
+      <h2>How Well Do You <span>Know Us?</span></h2>
+      <div class="quiz-card">
+        <p id="questionCount" class="eyebrow">QUESTION 1 / 5</p>
+        <h3 id="question">Loading...</h3>
+        <div id="answers" class="answers"></div>
+        <p id="quizFeedback" class="muted"></p>
+        <button id="nextQuestion" class="gold-btn" hidden>Next Question →</button>
+      </div>
+    </section>
+
+    <section class="section secret-section">
+      <p class="eyebrow">07 — A SECRET PLACE</p>
+      <h2>Something Just <span>For You</span></h2>
+      <p class="muted">A little secret is waiting behind this door.</p>
+
+      <div class="secret-card">
+        <div class="lock">♛</div>
+        <h3>Private Memories</h3>
+        <p>Enter the secret password to unlock your surprise.</p>
+        <input id="secretPassword" type="password" placeholder="Enter password">
+        <button class="gold-btn" id="unlockBtn">Unlock ✦</button>
+        <p id="passwordFeedback" class="feedback"></p>
+
+        <div id="secretContent" hidden>
+          <div class="secret-message">
+            <p class="eyebrow">YOU FOUND IT!</p>
+            <h3>Find Me ma Chello ✨</h3>
+            <p>
+              A little collection of memories, moments and photographs.
+              Every picture holds a story worth remembering.
+            </p>
+          </div>
+
+          <h3 class="gallery-heading">Our Secret Gallery</h3>
+          <p class="muted small">A big memory surrounded by little ones.</p>
+          <div id="secretGallery" class="secret-gallery"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-section">
+      <p class="eyebrow">08 — BEFORE YOU GO</p>
+      <div class="final-star">✦</div>
+      <h2>Stay Wonderful, <span>Mama.</span></h2>
+      <p>
+        Here's to more memories, more laughter, more adventures,
+        and many more chapters in our story.
+      </p>
+      <p class="final-sign">Always cheering for you. ♡</p>
+    </section>
+  </main>
+
+  <footer>
+    MADE WITH <span>♥</span> — JUST FOR MAMA
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
